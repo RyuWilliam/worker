@@ -1,0 +1,24 @@
+services:
+  ai_worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai_worker
+    environment:
+      SERVER_PORT: 7030
+      SPRING_RABBITMQ_HOST: rabbitmq
+      SPRING_RABBITMQ_PORT: 5672
+      SPRING_RABBITMQ_USERNAME: admin
+      SPRING_RABBITMQ_PASSWORD: admin
+      SPRING_MAIL_HOST: smtp.gmail.com
+      SPRING_MAIL_PORT: 587
+      SPRING_MAIL_USERNAME: wilielp2005@gmail.com
+      SPRING_MAIL_PASSWORD: mszbxlwcyqxkoyuo
+    networks:
+      - rabbitmq-network
+    restart: unless-stopped
+
+networks:
+  rabbitmq-network:
+    external: true
+    name: rabbitmq-network
