@@ -13,7 +13,7 @@ services:
       SPRING_MAIL_HOST: smtp.gmail.com
       SPRING_MAIL_PORT: 587
       SPRING_MAIL_USERNAME: wilielp2005@gmail.com
-      SPRING_MAIL_PASSWORD: mszbxlwcyqxkoyuo
+      SPRING_MAIL_PASSWORD: fzeljzdtsfakksjl
     networks:
       - rabbitmq-network
     restart: unless-stopped
